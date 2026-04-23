@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Workshop led by Instructor Patricia Allen">
+    
+    <title>Patricia Allen AI Workshop</title>
+
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #f39c12;
+            --light: #f4f6f7;
+            --dark: #1a252f;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: var(--dark);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 0.8rem 1.2rem;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            background: var(--secondary);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem 1rem;
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 0.7rem 1.2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+
+        .button:hover {
+            background: var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--primary);
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Patricia Allen AI Workshop</h1>
+    <p>Instructor: Patricia Allen</p>
+</header>
+
+<nav>
+    <a href="#overview">Overview</a>
+    <a href="#objectives">Objectives</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#resources">Resources</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+    <section id="overview">
+        <h2>Workshop Overview</h2>
+        <div class="card">
+            <p>
+                This workshop introduces practical applications of artificial intelligence in education, 
+                focusing on ethical use, critical thinking, and productivity enhancement. Participants 
+                will engage in hands-on activities and real-world examples.
+            </p>
+        </div>
+    </section>
+
+    <section id="objectives">
+        <h2>Learning Objectives</h2>
+        <div class="grid grid-3">
+            <div class="card">
+                <h3>Understand AI</h3>
+                <p>Explain core concepts of AI and how tools like ChatGPT function.</p>
+            </div>
+            <div class="card">
+                <h3>Apply Tools</h3>
+                <p>Use AI tools to enhance teaching, writing, and productivity.</p>
+            </div>
+            <div class="card">
+                <h3>Evaluate Critically</h3>
+                <p>Assess AI outputs for accuracy, bias, and reliability.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule">
+        <h2>Workshop Schedule</h2>
+        <div class="card">
+            <ul>
+                <li><strong>Introduction to AI</strong> – Foundations and terminology</li>
+                <li><strong>Hands-On Practice</strong> – Prompting and real tasks</li>
+                <li><strong>Ethics & Academic Integrity</strong></li>
+                <li><strong>Applications in Teaching</strong></li>
+                <li><strong>Q&A and Discussion</strong></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="resources">
+        <h2>Resources</h2>
+        <div class="card">
+            <p>Access materials, tools, and guides used in this workshop.</p>
+            <a href="#" class="button">View Materials</a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+            <p>Instructor: Patricia Allen</p>
+            <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Patricia Allen | AI Workshop</p>
+</footer>
+
+</body>
+</html>
